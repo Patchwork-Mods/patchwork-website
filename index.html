@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patchwork: a mod manager for every game</title>
+  <meta name="description" content="A mod manager that supports 300+ games and keeps your modpack in sync with your friends. Free and open source, for Windows, macOS and Linux.">
+  <link rel="icon" href="img/patchwork_icon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Patchwork">
+  <meta property="og:description" content="A mod manager that supports 300+ games and keeps your modpack in sync with your friends.">
+  <meta property="og:image" content="https://patchworkmods.com/img/shots/library.webp">
+  <meta property="og:url" content="https://patchworkmods.com/">
+  <link rel="stylesheet" href="style.css">
+  <script src="download.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/"><img src="img/patchwork_icon.svg" alt="" width="32" height="32"> Patchwork</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#sharing">Sharing</a>
+      <a href="https://github.com/patchwork-mods/patchwork/blob/main/docs/guide.md">Guide</a>
+      <a href="https://github.com/patchwork-mods/patchwork">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="logo" src="img/patchwork_logo.svg" alt="" width="120" height="120">
+      <h1>A mod manager for every<sup>*</sup> game</h1>
+      <p class="lede">Patchwork installs mods for 300+ games and keeps your modpack in sync with your friends.</p>
+      <div class="cta">
+        <a id="download" class="button" href="https://github.com/patchwork-mods/patchwork/releases/latest">Download</a>
+        <a class="button ghost" href="#install">Other platforms</a>
+      </div>
+      <p id="download-note" class="note">Free and open source (MIT) · Windows, macOS and Linux</p>
+      <p class="fine"><sup>*</sup> not actually every game</p>
+      <img class="shot hero-shot" src="img/shots/library.webp" alt="The game library, showing installed games as cover art" width="1440" height="900">
+    </section>
+
+    <section id="features" class="features">
+      <article>
+        <h2>300+ games</h2>
+        <p>Minecraft, almost every Thunderstore game, Helldivers 2, Hollow Knight, Celeste, Skyrim and more. Patchwork finds the games you have installed.</p>
+      </article>
+      <article>
+        <h2>Every major mod site</h2>
+        <p>Thunderstore, Nexus Mods, Modrinth, CurseForge, mod.io, GitHub and more. Paste a link and whatever the mod needs is added for you.</p>
+      </article>
+      <article>
+        <h2>Bring your mods with you</h2>
+        <p>Import r2modman profiles, Modrinth and CurseForge modpacks, or plain lists of links.</p>
+      </article>
+      <article>
+        <h2>Make it yours</h2>
+        <p>Add a game or change how one is handled with a small TOML file, and restyle the whole app with CSS themes.</p>
+      </article>
+    </section>
+
+    <section class="gallery">
+      <figure><img class="shot" src="img/shots/folders.webp" alt="A Lethal Company profile with its mods grouped into folders" width="1440" height="900" loading="lazy"><figcaption>Organise mods into folders</figcaption></figure>
+      <figure><img class="shot" src="img/shots/profiles.webp" alt="Hollow Knight: Silksong's profiles, in its theme" width="1440" height="900" loading="lazy"><figcaption>Profiles for each game</figcaption></figure>
+      <figure><img class="shot" src="img/shots/browse.webp" alt="Browsing Risk of Rain 2 mods, in its theme" width="1440" height="900" loading="lazy"><figcaption>Browse mods without leaving the app</figcaption></figure>
+      <figure><img class="shot" src="img/shots/theme-cards.webp" alt="Choosing a theme" width="1440" height="900" loading="lazy"><figcaption>Themes, including ones made for each game</figcaption></figure>
+    </section>
+
+    <section id="sharing" class="split">
+      <div>
+        <h2>Play the same mods as your friends</h2>
+        <ol>
+          <li>Right-click a profile, choose <b>Share…</b> and send the ticket to your friends.</li>
+          <li>They choose <b>New profile → Join</b> and paste it.</li>
+          <li>From then on, when anyone adds, removes or updates a mod, everyone gets the change.</li>
+        </ol>
+        <p>There's no server in between: changes go straight from one computer to another.</p>
+      </div>
+      <img class="shot" src="img/shots/sync.webp" alt="A shared Lethal Company profile's Sync tab: who it is shared with and what is synced" width="1440" height="900" loading="lazy">
+    </section>
+
+    <section id="install" class="install">
+      <h2>Install</h2>
+      <p>Download the file for your OS from the <a href="https://github.com/patchwork-mods/patchwork/releases/latest">latest release</a>. The app updates itself, and comes with the <code>patchwork</code> command-line tool.</p>
+      <table>
+        <thead><tr><th>OS</th><th>Download</th><th>The first time you open it</th></tr></thead>
+        <tbody>
+          <tr><td>Windows</td><td><code>.exe</code> installer</td><td>SmartScreen warns you, since it isn't signed yet: choose <b>More info</b> → <b>Run anyway</b>.</td></tr>
+          <tr><td>macOS (Apple Silicon)</td><td><code>.dmg</code></td><td>macOS blocks it, since it isn't signed yet: allow it under System Settings → Privacy &amp; Security → <b>Open Anyway</b>.</td></tr>
+          <tr><td>Debian, Ubuntu, Mint…</td><td><code>.deb</code></td><td></td></tr>
+          <tr><td>Fedora, openSUSE…</td><td><code>.rpm</code></td><td></td></tr>
+          <tr><td>Any other Linux</td><td><code>.AppImage</code></td><td></td></tr>
+        </tbody>
+      </table>
+      <details>
+        <summary>Just the command-line tool</summary>
+        <pre><code># Linux / macOS
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/patchwork-mods/patchwork/releases/latest/download/patchwork-cli-installer.sh | sh</code></pre>
+        <pre><code># Windows
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/patchwork-mods/patchwork/releases/latest/download/patchwork-cli-installer.ps1 | iex"</code></pre>
+      </details>
+      <p class="warn"><b>Patchwork is in alpha.</b> Back up any saves and game folders you care about, and please report problems on the <a href="https://github.com/patchwork-mods/patchwork/issues">issue tracker</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>Patchwork is <a href="https://github.com/patchwork-mods/patchwork/blob/main/LICENSE">MIT licensed</a>.</span>
+    <a href="https://github.com/patchwork-mods/patchwork">Source</a>
+    <a href="https://github.com/patchwork-mods/patchwork/blob/main/CHANGELOG.md">Changelog</a>
+    <a href="https://github.com/patchwork-mods/patchwork/blob/main/CONTRIBUTING.md">Contributing</a>
+  </footer>
+</body>
+</html>

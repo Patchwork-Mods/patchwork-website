@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="448" viewBox="0 0 448 448">
+  <defs><clipPath id="plate"><rect x="0" y="0" width="448" height="448" rx="64"/></clipPath></defs>
+  <g clip-path="url(#plate)">
+    <rect x="0" y="0" width="448" height="448" fill="#2B2F33"/>
+    <rect x="0" y="0" width="152" height="152" fill="#2B2F33"/>
+    <rect x="150" y="0" width="152" height="152" fill="#33383D"/>
+    <rect x="300" y="0" width="152" height="152" fill="#2F3338"/>
+    <rect x="0" y="150" width="152" height="152" fill="#363B40"/>
+    <rect x="150" y="150" width="152" height="152" fill="#2B2F33"/>
+    <rect x="300" y="150" width="152" height="152" fill="#31363B"/>
+    <rect x="0" y="300" width="152" height="152" fill="#2F3338"/>
+    <rect x="150" y="300" width="152" height="152" fill="#363B40"/>
+    <rect x="300" y="300" width="152" height="152" fill="#2B2F33"/>
+  </g>
+  <path d="M116 80 H332 V260 H180 V368 H116 Z M180 140 V200 H272 V140 Z" fill="#E8731A" fill-rule="evenodd"/>
+  <rect x="116" y="80" width="64" height="120" fill="#E8731A"/>
+  <rect x="116" y="200" width="64" height="168" fill="#D65F12"/>
+  <rect x="180" y="80" width="152" height="60" fill="#F0883A"/>
+  <rect x="272" y="140" width="60" height="120" fill="#E8731A"/>
+  <rect x="180" y="200" width="92" height="60" fill="#F5A15C"/>
+</svg>
